@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Personal portfolio of Rohit Vijay, BCA final-year student and aspiring developer.">
+<title>Rohit Vijay | Developer Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#080a12;--panel:#101421;--text:#f4f6ff;--muted:#9ba4ba;--purple:#9b7bff;--cyan:#52e0d0;--line:rgba(255,255,255,.1)}
+*{box-sizing:border-box;margin:0;padding:0;scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font-family:"DM Sans",sans-serif;line-height:1.65;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;z-index:-2;background:radial-gradient(circle at 80% 12%,rgba(119,78,255,.17),transparent 28%),radial-gradient(circle at 10% 55%,rgba(45,213,199,.09),transparent 26%),linear-gradient(145deg,#080a12,#0b1020 65%,#080a12)}
+a{color:inherit;text-decoration:none}.wrap{width:min(1120px,90%);margin:auto}
+nav{position:sticky;top:0;z-index:10;background:rgba(8,10,18,.78);backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}
+.navin{height:76px;display:flex;align-items:center;justify-content:space-between}
+.logo{font:700 1.25rem "Space Grotesk";letter-spacing:-1px}.logo span{color:var(--purple)}
+.links{display:flex;gap:27px;color:var(--muted);font-size:.9rem}.links a:hover{color:white}
+.menu{display:none;background:none;border:1px solid var(--line);color:white;padding:8px 11px;border-radius:9px}
+.hero{min-height:calc(100vh - 76px);display:grid;grid-template-columns:1.2fr .8fr;align-items:center;gap:55px;padding:75px 0}
+.eyebrow{display:inline-flex;align-items:center;gap:9px;color:var(--cyan);font-size:.82rem;letter-spacing:2px;text-transform:uppercase;font-weight:700}
+.dot{height:8px;width:8px;background:var(--cyan);border-radius:50%;box-shadow:0 0 15px var(--cyan)}
+h1,h2,h3{font-family:"Space Grotesk";line-height:1.12}h1{font-size:clamp(3.1rem,7vw,5.7rem);letter-spacing:-4px;margin:22px 0}
+.gradient{background:linear-gradient(100deg,#fff 10%,#b6a4ff 48%,#52e0d0);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{color:var(--muted);max-width:590px;font-size:1.08rem}
+.actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:30px}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 21px;border-radius:12px;font-weight:700;border:1px solid var(--line);transition:.25s}
+.primary{background:linear-gradient(110deg,#8662f5,#5b8df8);border:0;box-shadow:0 10px 30px #7258df35}.btn:hover{transform:translateY(-3px);box-shadow:0 12px 30px #8067ff38}
+.visual{height:430px;position:relative;display:grid;place-items:center}
+.orbit{position:absolute;width:330px;height:330px;border:1px solid #9b7bff55;border-radius:50%;animation:spin 18s linear infinite}
+.orbit:before,.orbit:after{content:"";position:absolute;width:12px;height:12px;border-radius:50%;background:var(--cyan);box-shadow:0 0 22px var(--cyan)}.orbit:before{top:40px;left:35px}.orbit:after{bottom:25px;right:35px;background:var(--purple)}
+@keyframes spin{to{transform:rotate(360deg)}}
+.profile{width:245px;height:245px;border-radius:35% 65% 55% 45%/45% 40% 60% 55%;display:grid;place-items:center;background:linear-gradient(145deg,#30235f,#142b43);border:1px solid #b29aff66;box-shadow:0 0 80px #8c6bff35,inset 0 0 40px #fff1;font:700 5rem "Space Grotesk";color:#e7ddff;animation:morph 8s ease-in-out infinite}
+@keyframes morph{50%{border-radius:60% 40% 35% 65%/55% 60% 40% 45%}}
+.float{position:absolute;padding:10px 14px;border:1px solid var(--line);border-radius:12px;background:#111827dd;color:#dfe5f8;font-size:.8rem;box-shadow:0 10px 30px #0005}.f1{top:55px;right:0}.f2{bottom:65px;left:0}
+section{padding:95px 0}.section-head{margin-bottom:38px}.kicker{color:var(--cyan);text-transform:uppercase;letter-spacing:2px;font-size:.75rem;font-weight:700}.section-head h2{font-size:clamp(2rem,4vw,3rem);margin-top:10px;letter-spacing:-1.5px}.section-head p{color:var(--muted);margin-top:12px;max-width:650px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{background:linear-gradient(145deg,#141a2a,#0e1320);border:1px solid var(--line);border-radius:18px;padding:25px;transition:.25s}
+.card:hover{transform:translateY(-5px);border-color:#9b7bff77}
+.card h3{font-size:1.2rem;margin:14px 0 9px}.card p{color:var(--muted);font-size:.94rem}
+.icon{width:43px;height:43px;border-radius:12px;display:grid;place-items:center;background:#9b7bff1c;color:#c4b4ff;font-size:1.25rem}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}.about-copy p{color:var(--muted);margin:15px 0}
+.tags{display:flex;gap:9px;flex-wrap:wrap;margin-top:22px}.tag{border:1px solid var(--line);background:#ffffff08;padding:8px 12px;border-radius:9px;color:#cbd2e5;font-size:.85rem}
+.skill{margin:18px 0}.skilltop{display:flex;justify-content:space-between;color:#dce2f3;font-size:.9rem;margin-bottom:8px}.track{height:7px;border-radius:10px;background:#252b3b;overflow:hidden}.fill{height:100%;width:var(--w);background:linear-gradient(90deg,var(--purple),var(--cyan));border-radius:10px}
+.project{min-height:230px;display:flex;flex-direction:column;justify-content:space-between}.project .number{font:600 2rem "Space Grotesk";color:#9b7bff55}.project a{color:var(--cyan);font-size:.9rem;margin-top:15px;display:inline-block}
+.timeline{border-left:1px solid #8f79ed66;margin-left:8px;padding-left:25px}.event{position:relative;margin:0 0 28px}.event:before{content:"";position:absolute;left:-31px;top:7px;width:10px;height:10px;background:var(--cyan);border-radius:50%;box-shadow:0 0 12px var(--cyan)}.event small{color:var(--cyan)}.event h3{margin:6px 0}.event p{color:var(--muted)}
+.contactbox{display:grid;grid-template-columns:1fr 1fr;gap:30px;background:linear-gradient(125deg,#17152c,#101b28);border:1px solid var(--line);padding:35px;border-radius:22px}.contactbox p{color:var(--muted);margin:12px 0}.contactlinks{display:grid;gap:12px;align-content:center}.contactlinks a{padding:13px 15px;border:1px solid var(--line);border-radius:11px;color:#dfe5f8}
+footer{border-top:1px solid var(--line);padding:25px 0;color:var(--muted);font-size:.85rem}.foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+.reveal{opacity:0;transform:translateY(18px);transition:.7s}.reveal.show{opacity:1;transform:none}
+@media(max-width:760px){.links{display:none;position:absolute;top:76px;left:0;right:0;background:#0c101c;padding:20px 5%;flex-direction:column;gap:15px;border-bottom:1px solid var(--line)}.links.open{display:flex}.menu{display:block}.hero{grid-template-columns:1fr;padding:65px 0 35px;gap:10px}.visual{height:330px}.orbit{width:260px;height:260px}.profile{width:190px;height:190px;font-size:4rem}h1{letter-spacing:-2px}.grid{grid-template-columns:1fr}.about,.contactbox{grid-template-columns:1fr}section{padding:70px 0}}
+</style>
+</head>
+<body>
+<nav><div class="wrap navin"><a class="logo" href="#home">PORT<span>FOLIO.</span></a><div class="links" id="links"><a href="#home">Home</a><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#education">Education</a><a href="#contact">Contact</a></div><button class="menu" id="menu" aria-label="Toggle menu">☰</button></div></nav>
+<main>
+<section class="hero wrap" id="home">
+<div class="reveal"><div class="eyebrow"><span class="dot"></span> Available to learn & collaborate</div><h1>Hi, I'm <span class="gradient">Rohit Vijay.</span><br>Creative Developer.</h1><p>I am a BCA final-year student and aspiring developer with basic Excel, HTML and Java skills. Currently pursuing my BCA final year and learning web development, Java and practical computer skills, one project at a time.</p><div class="actions"><a class="btn primary" href="#projects">Explore my work ↗</a><a class="btn" href="#contact">Let's connect</a></div></div>
+<div class="visual reveal"><div class="orbit"></div><div class="profile">YN</div><div class="float f1">✦ Curious mind</div><div class="float f2">⌘ Building my future</div></div>
+</section>
+<section id="about"><div class="wrap about"><div class="section-head reveal"><div class="kicker">01 / About me</div><h2>Learning today.<br><span class="gradient">Building tomorrow.</span></h2><p>I'm at the beginning of my development journey, focused on building strong fundamentals and creating things that are both useful and beautiful.</p></div><div class="card reveal"><h3>A little more about me</h3><p>I enjoy exploring technology, solving problems and learning how websites and applications work. I believe consistency, curiosity and hands-on practice are the keys to becoming a great developer.</p><div class="tags"><span class="tag">Problem solving</span><span class="tag">Creative thinking</span><span class="tag">Self learning</span><span class="tag">Teamwork</span></div></div></div></section>
+<section id="skills"><div class="wrap"><div class="section-head reveal"><div class="kicker">02 / My toolkit</div><h2>Skills & technologies</h2><p>My current learning stack. Skill levels are starter placeholders—update them to match your actual experience.</p></div><div class="grid"><div class="card reveal"><div class="icon">⌘</div><h3>Web development</h3><p>Building page structure, styling layouts and adding interactive behaviour.</p><div class="tags"><span class="tag">HTML</span><span class="tag">Basic Excel</span></div></div><div class="card reveal"><div class="icon">⌁</div><h3>Programming</h3><p>Learning programming fundamentals, logic and object-oriented concepts.</p><div class="tags"><span class="tag">Java</span><span class="tag">Programming basics</span></div></div><div class="card reveal"><div class="icon">◈</div><h3>Tools & workflow</h3><p>Getting comfortable with the tools used to create and manage projects.</p><div class="tags"><span class="tag">VS Code</span><span class="tag">Git basics</span><span class="tag">Browser DevTools</span></div></div></div></div></section>
+<section><div class="wrap"><div class="section-head reveal"><div class="kicker">03 / What I bring</div><h2>My strengths</h2></div><div class="grid"><div class="card reveal"><div class="icon">✦</div><h3>Fast learner</h3><p>I enjoy learning new concepts and applying them through practice.</p></div><div class="card reveal"><div class="icon">◎</div><h3>Attention to detail</h3><p>I care about clear layouts, readable code and thoughtful user experiences.</p></div><div class="card reveal"><div class="icon">↗</div><h3>Growth mindset</h3><p>I welcome feedback and treat every challenge as a chance to improve.</p></div></div></div></section>
+<section id="projects"><div class="wrap"><div class="section-head reveal"><div class="kicker">04 / Selected work</div><h2>Projects I'm building</h2><p>Starter project ideas are shown here. Replace these cards with your real projects and links as you complete them.</p></div><div class="grid"><div class="card project reveal"><div><div class="number">01</div><h3>Personal Portfolio</h3><p>A responsive portfolio website to introduce myself, showcase skills and share contact details.</p><div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span></div></div><a href="#contact">Project details ↗</a></div><div class="card project reveal"><div><div class="number">02</div><h3>Java Practice Programs</h3><p>A personal project currently in development. Details and a live demo will be added when it is ready.</p><div class="tags"><span class="tag">Java</span><span class="tag">OOP</span></div></div><a href="#contact">Project details ↗</a></div><div class="card project reveal"><div><div class="number">03</div><h3>Currently in progress</h3><p>My project is under development. I will share its details after completing the work.</p><div class="tags"><span class="tag">In progress</span></div></div><a href="#contact">Stay connected ↗</a></div></div></div></section>
+<section id="education"><div class="wrap"><div class="section-head reveal"><div class="kicker">05 / My journey</div><h2>Education & learning</h2><p>Add your exact institute, course and dates here before sharing this portfolio.</p></div><div class="card reveal"><div class="timeline"><div class="event"><small>Current</small><h3>Bachelor of Computer Applications (BCA)</h3><p>Currently pursuing · Final year</p></div><div class="event"><small>Earlier</small><h3>Higher Secondary Education</h3><p>School details can be added</p></div><div class="event"><small>Earlier</small><h3>Secondary Education</h3><p>School details can be added</p></div></div></div></div></section>
+<section id="contact"><div class="wrap"><div class="contactbox reveal"><div><div class="kicker">06 / Get in touch</div><h2 style="font-size:2.4rem;margin-top:12px">Have an idea?<br><span class="gradient">Let's talk.</span></h2><p>I'm open to learning opportunities, collaborations and conversations about technology. Reach out using the details here.</p><a class="btn primary" href="mailto:koshalvijay17@gmail.com">Send an email ↗</a></div><div class="contactlinks"><a href="mailto:koshalvijay17@gmail.com">✉ &nbsp; koshalvijay17@gmail.com</a><a href="tel:+917062968085">☎ &nbsp; +91 7062968085</a><a href="https://maps.google.com/?q=Plot+No+17+Vinayak+Vihar+3rd+Khora+Bissal+Jhotwara+Jaipur">⌖ &nbsp; Plot No. 17, Vinayak Vihar 3rd, Khora Bisal, Jhotwara, Jaipur</a><a href="https://www.linkedin.com/" target="_blank" rel="noreferrer">in &nbsp; LinkedIn profile — add your URL</a><a href="https://github.com/" target="_blank" rel="noreferrer">⌘ &nbsp; GitHub profile — add your URL</a><a href="https://www.instagram.com/" target="_blank" rel="noreferrer">◎ &nbsp; Instagram — add your URL</a></div></div></div></section>
+</main>
+<footer><div class="wrap foot"><span>© <span id="year"></span> Rohit Vijay. Crafted with curiosity.</span><a href="#home">Back to top ↑</a></div></footer>
+<script>
+document.getElementById('year').textContent=new Date().getFullYear();
+const menu=document.getElementById('menu'),links=document.getElementById('links');
+menu.addEventListener('click',()=>links.classList.toggle('open'));
+links.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>links.classList.remove('open')));
+const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('show');observer.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+</script>
+</body></html>
